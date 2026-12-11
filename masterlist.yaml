@@ -7218,14 +7218,14 @@ plugins:
       - <<: *alreadyInX
         condition: 'active("Armorsmith Extended.esp")'
         subs: [ 'Armorsmith Extended' ]
-  - name: 'llamaCompanionHeather.esp'
+  - name: 'llamaCompanionHeather(v2)?\.esp'
     url: [ 'https://www.nexusmods.com/fallout4/mods/23273/' ]
     msg:
       - <<: *patch3rdParty
         subs:
           - 'Full Dialogue Interface'
           - '[Heather Casdin patch](https://www.nexusmods.com/fallout4/mods/24314)'
-        condition: '(checksum("interface/dialoguemenu.swf", FD1941F1) or checksum("interface/multiactivatemenu.swf", 7A51282D)) and checksum("llamaCompanionHeather.esp", 1FD60CC1)'
+        condition: '(checksum("interface/dialoguemenu.swf", FD1941F1) or checksum("interface/multiactivatemenu.swf", 7A51282D)) and (checksum("llamaCompanionHeather.esp", 1FD60CC1) or checksum("llamaCompanionHeatherv2.esp", F5093911))'
       - <<: *patch3rdParty
         subs:
           - "Valdacil's Item Sorting"
