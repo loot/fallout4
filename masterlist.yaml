@@ -4783,6 +4783,11 @@ plugins:
         name: 'Saint Of All Saints Statue'
       - link: 'https://www.nexusmods.com/fallout4/mods/74459/'
         name: 'Illusive Fixes and Merges'
+    msg:
+      - <<: *patchUpdateAvailable
+        type: warn
+        subs: [ '[Illusive Fixes and Merges](https://www.nexusmods.com/fallout4/mods/74459/)' ]
+        condition: 'checksum("InoueSaintOFAllSaints.esl", D49E3021)'
 
   - name: 'WestTekTacticalOptics(-AWKCR)?\.esp'
     url:
